@@ -35,29 +35,31 @@ I'm doing research on mobile robots for medical care.
 ### 📥 Download
 
 **PGP Key (.asc):**   
-[🔗 Download kawata-yuya_0x97752CA6_public.asc](https://gist.githubusercontent.com/kawata-yuya/0bddd3cfdedc93749cc7988148db8e3c/raw/23105b51850ef5ace723d538bd7e34d232ad8860/kawata-yuya_0x97752CA6_public.asc)
+[🔗 https://github.com/kawata-yuya.gpg](https://github.com/kawata-yuya.gpg)
 
 **Fingerprint:**  
-`B160 8120 F763 9130 E8AC  AACA 1FDE F4D9 9775 2CA6`
+`C065 9F3A E08D 1B77 0CA7  9402 0EB7 CF9E E2F8 D81A`
+
+> Migrated on 2026-12-05 from the previous key (ed25519 / `B160 8120 F763 9130 E8AC  AACA 1FDE F4D9 9775 2CA6`). The old and new keys are cross-signed.
 
 ### 📡 Import From Keyserver
 
 ```
-$ gpg --recv-keys B1608120F7639130E8ACAACA1FDEF4D997752CA6
+$ gpg --recv-keys C0659F3AE08D1B770CA794020EB7CF9EE2F8D81A
 ```
 
-### 📄 Key Metadata (ed25519)
+You can also verify the key on the Ubuntu keyserver:
+[🔗 keyserver.ubuntu.com](https://keyserver.ubuntu.com/pks/lookup?search=0xC0659F3AE08D1B770CA794020EB7CF9EE2F8D81A&fingerprint=on&op=index)
+
+### 📄 Key Metadata (nistp521)
 
 ```
-$ gpg -k B1608120F7639130E8ACAACA1FDEF4D997752CA6
-pub   ed25519 2025-04-06 [SC] [expires: 2028-04-05]
-      B1608120F7639130E8ACAACA1FDEF4D997752CA6
-uid           [ unknown] kawatayuya (Kawata yuya's primary email for contact.) <kwtyuya@gmail.com>
-sub   ed25519 2025-04-06 [S] [expires: 2026-04-06]
-sub   cv25519 2025-04-06 [E] [expires: 2026-04-06]
-sub   ed25519 2026-03-27 [S] [expires: 2027-04-06]
-sub   cv25519 2026-03-27 [E] [expires: 2027-04-06]
-...
+$ gpg -k C0659F3AE08D1B770CA794020EB7CF9EE2F8D81A
+pub   nistp521 2026-12-05 [SC] [expires: 2029-12-04]
+      C0659F3AE08D1B770CA794020EB7CF9EE2F8D81A
+uid           [  full  ] kawatayuya (Kawata yuya's primary email for contact.) <kwtyuya@gmail.com>
+sub   nistp521 2026-12-05 [S] [expires: 2027-12-05]
+sub   nistp521 2026-12-05 [E] [expires: 2027-12-05]
 ```
 
 <!--
