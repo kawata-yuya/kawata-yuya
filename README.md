@@ -40,7 +40,7 @@ I'm doing research on mobile robots for medical care.
 **Fingerprint:**  
 `C065 9F3A E08D 1B77 0CA7  9402 0EB7 CF9E E2F8 D81A`
 
-> Migrated on 2026-12-05 from the previous key (ed25519 / `B160 8120 F763 9130 E8AC  AACA 1FDE F4D9 9775 2CA6`). The old and new keys are cross-signed.
+> Migrated on 2026-12-05 from the previous key (ed25519 / `B160 8120 F763 9130 E8AC  AACA 1FDE F4D9 9775 2CA6`). The old and new keys are cross-signed. ([🔗 previous key on keyserver.ubuntu.com](https://keyserver.ubuntu.com/pks/lookup?search=0xB1608120F7639130E8ACAACA1FDEF4D997752CA6&fingerprint=on&op=index))
 
 ### 📡 Import From Keyserver
 
